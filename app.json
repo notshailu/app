@@ -1,0 +1,102 @@
+{
+  "expo": {
+    "name": "tastizo",
+    "slug": "tastizo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2A9C64"
+    },
+    "scheme": "tastizo",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tastizo.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "LSApplicationQueriesSchemes": [
+          "tel",
+          "mailto",
+          "sms",
+          "whatsapp",
+          "upi",
+          "tez",
+          "phonepe",
+          "paytmmp",
+          "gpay",
+          "credpay",
+          "bhim",
+          "maps",
+          "comgooglemaps"
+        ],
+        "NSCameraUsageDescription": "Allow access to the camera for uploads, profile photos, and checkout flows.",
+        "NSLocationWhenInUseUsageDescription": "Allow access to your location for address selection, delivery tracking, and maps.",
+        "NSMicrophoneUsageDescription": "Allow access to the microphone for voice search, audio notes, and media capture.",
+        "NSPhotoLibraryUsageDescription": "Allow access to your photo library for uploads and profile updates.",
+        "NSPhotoLibraryAddUsageDescription": "Allow saving invoices, images, and downloaded files to your photo library."
+      }
+    },
+    "android": {
+      "package": "com.tastizo.app",
+      "googleServicesFile": "./google-services.json",
+      "ndkVersion": "26.1.10909125",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "POST_NOTIFICATIONS",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "READ_MEDIA_AUDIO"
+      ]
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "@react-native-firebase/app",
+      "@react-native-firebase/messaging",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#2A9C64"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "ndkVersion": "26.1.10909125",
+            "extraMavenRepos": [
+              "../../node_modules/@notifee/react-native/android/libs"
+            ]
+          },
+          "ios": {
+            "useFrameworks": "static"
+          }
+        }
+      ],
+      "expo-font",
+      "expo-web-browser"
+    ],
+"experiments": {
+  "typedRoutes": true
+}
+  }
+}
